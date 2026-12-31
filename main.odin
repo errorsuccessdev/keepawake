@@ -3,7 +3,7 @@ package keepawake
 import win "core:sys/windows"
 import "base:runtime"
 
-IDI_ON :: 101
+IDI_ICON :: 101
 WMAPP_NOTIFYICON :: (win.WM_APP + 1)
 NOTIFYICON_VERSION_4 :: 4 // TODO: Add to Odin?
 
@@ -72,7 +72,7 @@ showTrayApplet :: proc(hinst: win.HINSTANCE, hwnd: win.HWND) ->
 {
     iconData := new(win.NOTIFYICONDATAW)
     hicon := win.LoadImageW(hinst, 
-        cast(win.LPCWSTR)win.MAKEINTRESOURCEW(IDI_ON), 
+        cast(win.LPCWSTR)win.MAKEINTRESOURCEW(IDI_ICON), 
         win.IMAGE_ICON, 0, 0, 
         win.LR_SHARED | win.LR_DEFAULTSIZE)
     iconData^ = {

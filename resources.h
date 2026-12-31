@@ -1,1 +1,1 @@
-#define IDI_ON 101
+#define IDI_ICON 101
